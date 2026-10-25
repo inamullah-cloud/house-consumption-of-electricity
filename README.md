@@ -83,7 +83,14 @@ The forecasting application then uses the model iteratively to generate future p
 
 ---
 
+<<<<<<< HEAD
 ## 📉 Model Evaluation
+=======
+## Evalution:
+**Show 200 hundered comparsion of actual and predicted values through line graph**
+|:---:|:---:|
+     ![Prediction Graph](static/camparsion.png)
+>>>>>>> 326d9c5 (Fix prediction graph image path)
 
 To evaluate forecasting performance, the project includes a comparison between actual and predicted power-consumption values.
 
