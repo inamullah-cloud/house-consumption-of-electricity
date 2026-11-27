@@ -174,6 +174,49 @@ Because the original household power-consumption dataset contains minute-level r
 For reliable evaluation, the actual and predicted values should also be compared using the same timestamps and preprocessing procedure.
 
 ---
+## 🐳 Run with Docker (Recommended)
+
+A pre-built Docker image is available on Docker Hub: **[`inamullahcloud/power-app`](https://docker.com)**.
+
+### Option 1: Pull and Run from Docker Hub
+
+Make sure `household_power_consumption.txt` is placed inside a local `data/` directory, then run:
+
+```bash
+docker pull inamullahcloud/power-app:latest
+
+docker run -d --name power-app -p 8000:8000 \
+  -v "\$(pwd)/data:/code/data" \
+  inamullahcloud/power-app:latest
+```
+
+### Option 2: Run with Docker Compose
+
+1. Create or use the included `docker-compose.yml`:
+   ```yaml
+   services:
+     power-app:
+       image: inamullahcloud/power-app:latest
+       build: .
+       container_name: power-app
+       ports:
+         - "8000:8000"
+       volumes:
+         - ./data:/code/data
+       restart: unless-stopped
+   ```
+2. Start the application:
+   ```bash
+   docker compose up -d
+   ```
+
+Once running, open **[`http://localhost:8000`](http://localhost:8000)** in your browser or test the API directly:
+
+```bash
+curl -X POST "http://localhost:8000/predict" \
+  -H "Content-Type: application/json" \
+  -d '{"date_time": "2026-11-27T20:00:00", "global_active_power": 1.45}'
+```
 
 ## 💻 Installation and Setup
 
