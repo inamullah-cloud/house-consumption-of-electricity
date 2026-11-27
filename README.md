@@ -299,7 +299,10 @@ house-consumption-of-electricity/
 ├── templates/
 │   └── index.html
 ├── requirements.txt
+├── Dockerfile
+|   └── docker-compose.yml
 └── README.md
+
 ```
 
 **Important:** The actual filenames and folders in your GitHub repository must match the paths used by the application. If any files are missing, add them to the repository or update the application paths accordingly.
