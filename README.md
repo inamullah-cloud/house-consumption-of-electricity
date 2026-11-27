@@ -83,14 +83,7 @@ The forecasting application then uses the model iteratively to generate future p
 
 ---
 
-<<<<<<< HEAD
 ## 📉 Model Evaluation
-=======
-## Evalution:
-**Show 200 hundered comparsion of actual and predicted values through line graph**
-|:---:|:---:|
-     ![Prediction Graph](static/camparsion.png)
->>>>>>> 326d9c5 (Fix prediction graph image path)
 
 To evaluate forecasting performance, the project includes a comparison between actual and predicted power-consumption values.
 
@@ -409,8 +402,9 @@ Potential future enhancements include:
 ## 👨‍💻 Author and Repository
 
 **GitHub Repository:**  
-https://github.com/inamullahcraker-cloud/house-consumption-of-electricity
+https://github.com/inamullah-cloud/house-consumption-of-electricity
 
 Contributions, suggestions, and feedback are welcome. If you find this project useful, consider giving the repository a ⭐ on GitHub.
 
 ---
+

@@ -1,0 +1,10 @@
+services:
+  power-app:
+    image: inamullahcloud/power-app:latest
+    build: .
+    container_name: power-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/code/data
+    restart: unless-stopped
