@@ -227,7 +227,7 @@ Follow these steps to run the Household Power Consumption Forecasting Web App on
 First, make sure Git is installed. Open your terminal and run:
 
 ```bash
-git clone https://github.com/inamullahcraker-cloud/house-consumption-of-electricity.git
+git clone https://github.com/inamullah-cloud/house-consumption-of-electricity.git
 ```
 
 Navigate to the project directory:
